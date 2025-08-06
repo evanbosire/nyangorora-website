@@ -2,6 +2,7 @@
 
 import { motion, Variants } from 'framer-motion';
 import Image from 'next/image';
+import type { StaticImageData } from 'next/image';
 import askah from '@/assets/images/askah.jpg';
 import jackline from '@/assets/images/jackline.jpg';
 import jared from '@/assets/images/jared.jpg';
@@ -14,7 +15,7 @@ type AnimationDirection = 'left' | 'right' | 'bottom';
 interface TeamMember {
   name: string;
   role: string;
-  image: any; // Use proper image type if available
+  image: StaticImageData; // Use proper image type if available
   direction: AnimationDirection;
 }
 
